@@ -47,7 +47,7 @@
         <maven.compiler.release>21</maven.compiler.release>
 
         <jdbc-proc.version>2.0-12</jdbc-proc.version>
-        <spring.version>7.0.10</spring.version>
+        <spring.version>7.0.12</spring.version>
         <slf4j.version>2.0.19</slf4j.version>
         <logback.version>1.6.5</logback.version>
     </properties>
@@ -72,11 +72,11 @@
                 <scope>import</scope>
             </dependency>
 
-            <!-- guice 7.0.0 brings guava 31.0.1-jre (CVE-2023-2976, CVE-2020-8908) -->
+            <!-- guice 7.0.0 brings guava 31.0.1-jre (CVE-2023-2976, CVE-2020-8908, CVE-2026-118042) -->
             <dependency>
                 <groupId>com.google.guava</groupId>
                 <artifactId>guava</artifactId>
-                <version>33.7.2-jre</version>
+                <version>33.8.0-jre</version>
             </dependency>
         </dependencies>
     </dependencyManagement>
